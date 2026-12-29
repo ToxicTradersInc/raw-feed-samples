@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "event_id": 10,
+    "stop_on_no_trade": false,
+    "fudge_eps": 1e-05,
+    "confirmation": {
+      "main_from": "C",
+      "secondary_from": "NoTrade"
+    }
+  },
+  "groups": [
+    {
+      "name": "Example release",
+      "timeout_ms": 500,
+      "wait_mode": "prn",
+      "items": [
+        {
+          "ids": "99001",
+          "name": "Example indicator A",
+          "role": "main",
+          "forecast": 0.3,
+          "scale": 1.0,
+          "buy_side": "upper",
+          "thresholds": {
+            "lower": {
+              "N": -0.4,
+              "A": -0.2,
+              "T": -0.1,
+              "C": -0.05
+            },
+            "upper": {
+              "C": 0.05,
+              "T": 0.1,
+              "A": 0.2,
+              "N": 0.4
+            }
+          }
+        },
+        {
+          "ids": "99002",
+          "name": "Example indicator B",
+          "role": "secondary",
+          "forecast": -1.0,
+          "scale": 1.0,
+          "buy_side": "upper",
+          "thresholds": {
+            "lower": {
+              "N": -0.8,
+              "A": -0.5,
+              "T": -0.3,
+              "C": -0.1
+            },
+            "upper": {
+              "C": 0.1,
+              "T": 0.3,
+              "A": 0.5,
+              "N": 0.8
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

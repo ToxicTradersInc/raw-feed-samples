@@ -1,0 +1,41 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lut:
+    name: LUT scenarios, ${{ matrix.language }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - language: Python
+            run: python3 lut/python/lut.py --test lut/tables/test-vectors.json
+          - language: Node.js
+            run: node lut/nodejs/lut.js --test lut/tables/test-vectors.json
+          - language: C#
+            run: dotnet run --project lut/csharp -- --test lut/tables/test-vectors.json
+          - language: Go
+            run: cd lut/go && go run lut.go --test ../tables/test-vectors.json
+          - language: Java
+            run: java lut/java/Lut.java --test lut/tables/test-vectors.json
+          - language: C++
+            run: g++ -std=c++17 -O2 -Wall -Wextra -o /tmp/lut lut/cpp/lut.cpp && /tmp/lut --test lut/tables/test-vectors.json
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reproduce the shared scenarios
+        run: ${{ matrix.run }}
+
+  examples:
+    name: Receivers and workflow against the simulator
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run every example against the simulator
+        run: bash ci/smoke.sh

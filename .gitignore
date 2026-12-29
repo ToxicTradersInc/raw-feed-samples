@@ -1,0 +1,14 @@
+# Build output of the examples
+__pycache__/
+*.pyc
+node_modules/
+bin/
+obj/
+*.class
+/go/receiver
+/go/receiver.exe
+/cpp/receiver
+/receiver
+
+# Log written by the workflow examples
+values.csv

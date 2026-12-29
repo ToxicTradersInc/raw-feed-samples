@@ -1,0 +1,1979 @@
+{
+ "about": "Scenarios every implementation of the LUT must reproduce. Times are milliseconds from an arbitrary start. Expected: the final outcome of every group, in file order, and the summary of the file.",
+ "tables": {
+  "main_and_secondary": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      },
+      {
+       "ids": "3",
+       "name": "Revision",
+       "role": "secondary",
+       "forecast": 0.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "two_mains": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      },
+      {
+       "ids": "2",
+       "name": "Core",
+       "role": "main",
+       "forecast": 0.3,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -0.4,
+         "A": -0.2,
+         "T": -0.1,
+         "C": -0.05
+        },
+        "upper": {
+         "C": 0.05,
+         "T": 0.1,
+         "A": 0.2,
+         "N": 0.4
+        }
+       }
+      },
+      {
+       "ids": "3",
+       "name": "Revision",
+       "role": "secondary",
+       "forecast": 0.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "pra": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "pra",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      },
+      {
+       "ids": "3",
+       "name": "Revision",
+       "role": "secondary",
+       "forecast": 0.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "prn": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "prn",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      },
+      {
+       "ids": "3",
+       "name": "Revision",
+       "role": "secondary",
+       "forecast": 0.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "stop_on_no_trade": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05,
+    "stop_on_no_trade": true
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      },
+      {
+       "ids": "3",
+       "name": "Revision",
+       "role": "secondary",
+       "forecast": 0.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "confirm_from_t": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05,
+    "stop_on_no_trade": true,
+    "confirmation": {
+     "main_from": "T",
+     "secondary_from": "NoTrade"
+    }
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      },
+      {
+       "ids": "2",
+       "name": "Core",
+       "role": "main",
+       "forecast": 0.3,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -0.4,
+         "A": -0.2,
+         "T": -0.1,
+         "C": -0.05
+        },
+        "upper": {
+         "C": 0.05,
+         "T": 0.1,
+         "A": 0.2,
+         "N": 0.4
+        }
+       }
+      },
+      {
+       "ids": "3",
+       "name": "Revision",
+       "role": "secondary",
+       "forecast": 0.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "lower_is_buy": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "4",
+       "name": "Unemployment rate",
+       "role": "main",
+       "forecast": 4.3,
+       "buy_side": "lower",
+       "thresholds": {
+        "lower": {
+         "N": -0.3,
+         "A": -0.2,
+         "T": -0.1,
+         "C": -0.05
+        },
+        "upper": {
+         "C": 0.05,
+         "T": 0.1,
+         "A": 0.2,
+         "N": 0.3
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "scaled": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "5",
+       "name": "Jobs, reported in units",
+       "role": "main",
+       "forecast": 150.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -100,
+         "A": -50,
+         "T": -25,
+         "C": -10
+        },
+        "upper": {
+         "C": 10,
+         "T": 25,
+         "A": 50,
+         "N": 100
+        }
+       },
+       "scale": 0.001
+      }
+     ]
+    }
+   ]
+  },
+  "coefficient": {
+   "meta": {
+    "event_id": 10
+   },
+   "coefficients": {
+    "1": 0.5
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "two_ids": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "6,60",
+       "name": "Indicator with two IDs",
+       "role": "main",
+       "forecast": 0.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -4,
+         "A": -3,
+         "T": -2,
+         "C": -1
+        },
+        "upper": {
+         "C": 1,
+         "T": 2,
+         "A": 3,
+         "N": 4
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "two_groups": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05
+   },
+   "groups": [
+    {
+     "name": "Headline group",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      },
+      {
+       "ids": "3",
+       "name": "Revision",
+       "role": "secondary",
+       "forecast": 0.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ],
+     "event_id": 11
+    },
+    {
+     "name": "Rate group",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "4",
+       "name": "Unemployment rate",
+       "role": "main",
+       "forecast": 4.3,
+       "buy_side": "lower",
+       "thresholds": {
+        "lower": {
+         "N": -0.3,
+         "A": -0.2,
+         "T": -0.1,
+         "C": -0.05
+        },
+        "upper": {
+         "C": 0.05,
+         "T": 0.1,
+         "A": 0.2,
+         "N": 0.3
+        }
+       }
+      }
+     ],
+     "event_id": 12
+    }
+   ]
+  },
+  "shared_item": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05
+   },
+   "groups": [
+    {
+     "name": "Fast",
+     "timeout_ms": 500,
+     "wait_mode": "prn",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ],
+     "event_id": 11
+    },
+    {
+     "name": "Full",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      },
+      {
+       "ids": "2",
+       "name": "Core",
+       "role": "main",
+       "forecast": 0.3,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -0.4,
+         "A": -0.2,
+         "T": -0.1,
+         "C": -0.05
+        },
+        "upper": {
+         "C": 0.05,
+         "T": 0.1,
+         "A": 0.2,
+         "N": 0.4
+        }
+       }
+      },
+      {
+       "ids": "3",
+       "name": "Revision",
+       "role": "secondary",
+       "forecast": 0.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ],
+     "event_id": 12
+    }
+   ]
+  },
+  "no_timeout": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 0,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      },
+      {
+       "ids": "3",
+       "name": "Revision",
+       "role": "secondary",
+       "forecast": 0.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "disabled": {
+   "meta": {
+    "event_id": 10,
+    "fudge_eps": 1e-05,
+    "disabled": true
+   },
+   "groups": [
+    {
+     "name": "Release",
+     "timeout_ms": 500,
+     "wait_mode": "all",
+     "items": [
+      {
+       "ids": "1",
+       "name": "Headline",
+       "role": "main",
+       "forecast": 100.0,
+       "buy_side": "upper",
+       "thresholds": {
+        "lower": {
+         "N": -40,
+         "A": -20,
+         "T": -10,
+         "C": -5
+        },
+        "upper": {
+         "C": 5,
+         "T": 10,
+         "A": 20,
+         "N": 40
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "legacy_items": {
+   "meta": {
+    "event_id": 10,
+    "collect_window_ms": 300
+   },
+   "items": [
+    {
+     "ids": "1",
+     "name": "Headline",
+     "role": "main",
+     "forecast": 100.0,
+     "buy_side": "upper",
+     "thresholds": {
+      "lower": {
+       "N": -40,
+       "A": -20,
+       "T": -10,
+       "C": -5
+      },
+      "upper": {
+       "C": 5,
+       "T": 10,
+       "A": 20,
+       "N": 40
+      }
+     }
+    },
+    {
+     "ids": "3",
+     "name": "Revision",
+     "role": "secondary",
+     "forecast": 0.0,
+     "buy_side": "upper",
+     "thresholds": {
+      "lower": {
+       "N": -40,
+       "A": -20,
+       "T": -10,
+       "C": -5
+      },
+      "upper": {
+       "C": 5,
+       "T": 10,
+       "A": 20,
+       "N": 40
+      }
+     }
+    }
+   ]
+  }
+ },
+ "cases": [
+  {
+   "name": "main beats the forecast, secondary is neutral: buy at grade A",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": 1
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "main misses the forecast: sell at grade T",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 88
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "SellT"
+    }
+   ],
+   "summary": "SellT"
+  },
+  {
+   "name": "grade N is the strongest",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 150
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyN"
+    }
+   ],
+   "summary": "BuyN"
+  },
+  {
+   "name": "grade C is a direction only and is not traded",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 107
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "NoTrade",
+     "code": null
+    }
+   ],
+   "summary": "NoTrade"
+  },
+  {
+   "name": "main inside the C corridor",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 101
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "NoTrade",
+     "code": null
+    }
+   ],
+   "summary": "NoTrade"
+  },
+  {
+   "name": "two main items in opposite directions: conflict, even at grade C",
+   "table": "two_mains",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 2,
+     "id": 2,
+     "value": 0.24
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Conflict",
+     "code": null
+    }
+   ],
+   "summary": "Conflict"
+  },
+  {
+   "name": "two main items agree: the stronger grade is traded",
+   "table": "two_mains",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 112
+    },
+    {
+     "at_ms": 2,
+     "id": 2,
+     "value": 0.75
+    },
+    {
+     "at_ms": 4,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyN"
+    }
+   ],
+   "summary": "BuyN"
+  },
+  {
+   "name": "a secondary item with a trade code against the main item: conflict",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": -12
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Conflict",
+     "code": null
+    }
+   ],
+   "summary": "Conflict"
+  },
+  {
+   "name": "a secondary item at grade C against the main item does not cancel",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": -7
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "a secondary item on the same side",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": 25
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "a secondary item alone never trades",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 3,
+     "value": 50
+    },
+    {
+     "at_ms": 3,
+     "id": 1,
+     "value": 101
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "NoTrade",
+     "code": null
+    }
+   ],
+   "summary": "NoTrade"
+  },
+  {
+   "name": "the secondary item arrives first, then the opposite main item",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 3,
+     "value": -12
+    },
+    {
+     "at_ms": 4,
+     "id": 1,
+     "value": 125
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Conflict",
+     "code": null
+    }
+   ],
+   "summary": "Conflict"
+  },
+  {
+   "name": "an item is missing when the timer runs out",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 500,
+     "tick": true
+    },
+    {
+     "at_ms": 501,
+     "tick": true
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Timeout",
+     "code": null
+    }
+   ],
+   "summary": "Timeout"
+  },
+  {
+   "name": "the timer has not run out yet: still open",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 500,
+     "tick": true
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": null,
+     "code": null
+    }
+   ],
+   "summary": null
+  },
+  {
+   "name": "an item arrives after the timer ran out",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 1300,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Timeout",
+     "code": null
+    }
+   ],
+   "summary": "Timeout"
+  },
+  {
+   "name": "an item arrives exactly at the deadline and is accepted",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 500,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "PRA: a main item at grade A does not wait for the rest",
+   "table": "pra",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "PRA does not fire at grade T",
+   "table": "pra",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 112
+    },
+    {
+     "at_ms": 501,
+     "tick": true
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Timeout",
+     "code": null
+    }
+   ],
+   "summary": "Timeout"
+  },
+  {
+   "name": "PRN: a main item at grade N does not wait for the rest",
+   "table": "prn",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 55
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "SellN"
+    }
+   ],
+   "summary": "SellN"
+  },
+  {
+   "name": "PRN does not fire at grade A",
+   "table": "prn",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 501,
+     "tick": true
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Timeout",
+     "code": null
+    }
+   ],
+   "summary": "Timeout"
+  },
+  {
+   "name": "an early exit never overrides a conflict already received",
+   "table": "prn",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 3,
+     "value": -12
+    },
+    {
+     "at_ms": 2,
+     "id": 1,
+     "value": 150
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Conflict",
+     "code": null
+    }
+   ],
+   "summary": "Conflict"
+  },
+  {
+   "name": "stop_on_no_trade: a main item below grade C closes the group at once",
+   "table": "stop_on_no_trade",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 101
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "NoTrade",
+     "code": null
+    }
+   ],
+   "summary": "NoTrade"
+  },
+  {
+   "name": "stop_on_no_trade: a main item at grade C waits no longer for the secondary item",
+   "table": "stop_on_no_trade",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 107
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "NoTrade",
+     "code": null
+    }
+   ],
+   "summary": "NoTrade"
+  },
+  {
+   "name": "stop_on_no_trade does not close a group whose main item is tradable",
+   "table": "stop_on_no_trade",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "confirmation from T: a main item at grade C closes the group",
+   "table": "confirm_from_t",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 2,
+     "id": 2,
+     "value": 0.36
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "NoTrade",
+     "code": null
+    }
+   ],
+   "summary": "NoTrade"
+  },
+  {
+   "name": "confirmation from T: both main items tradable",
+   "table": "confirm_from_t",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 2,
+     "id": 2,
+     "value": 0.45
+    },
+    {
+     "at_ms": 4,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "an item where a lower figure is the buy side",
+   "table": "lower_is_buy",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 4,
+     "value": 4.1
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "the same item, a higher figure: sell",
+   "table": "lower_is_buy",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 4,
+     "value": 4.7
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "SellN"
+    }
+   ],
+   "summary": "SellN"
+  },
+  {
+   "name": "a figure exactly on a threshold counts: 4.2 against 4.3 with T at -0.1",
+   "table": "lower_is_buy",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 4,
+     "value": 4.2
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyT"
+    }
+   ],
+   "summary": "BuyT"
+  },
+  {
+   "name": "scale: a figure in units against a forecast in thousands",
+   "table": "scaled",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 5,
+     "value": 210000
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "coefficient: the figure is multiplied before the comparison",
+   "table": "coefficient",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 250
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "an item known under two IDs: the second ID works",
+   "table": "two_ids",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 60,
+     "value": 3.5
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "a repeated figure replaces the earlier one",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 107
+    },
+    {
+     "at_ms": 1,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "a repeated figure in the opposite direction is a conflict",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 107
+    },
+    {
+     "at_ms": 1,
+     "id": 1,
+     "value": 80
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Conflict",
+     "code": null
+    }
+   ],
+   "summary": "Conflict"
+  },
+  {
+   "name": "an indicator that is not in the file is ignored",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 77,
+     "value": 999
+    },
+    {
+     "at_ms": 1,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "two groups decide independently",
+   "table": "two_groups",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 1,
+     "id": 4,
+     "value": 4.7
+    },
+    {
+     "at_ms": 3,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Headline group",
+     "outcome": "Trade",
+     "code": "BuyA"
+    },
+    {
+     "group": "Rate group",
+     "outcome": "Trade",
+     "code": "SellN"
+    }
+   ],
+   "summary": "SellN"
+  },
+  {
+   "name": "two groups: one trades, one conflicts; the trade leads the summary",
+   "table": "two_groups",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 1,
+     "id": 3,
+     "value": -12
+    },
+    {
+     "at_ms": 2,
+     "id": 4,
+     "value": 4.1
+    }
+   ],
+   "expect": [
+    {
+     "group": "Headline group",
+     "outcome": "Conflict",
+     "code": null
+    },
+    {
+     "group": "Rate group",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "two groups: conflict comes before timeout in the summary",
+   "table": "two_groups",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 1,
+     "id": 3,
+     "value": -12
+    }
+   ],
+   "expect": [
+    {
+     "group": "Headline group",
+     "outcome": "Conflict",
+     "code": null
+    },
+    {
+     "group": "Rate group",
+     "outcome": null,
+     "code": null
+    }
+   ],
+   "summary": "Conflict"
+  },
+  {
+   "name": "an item shared by two groups: the fast group trades, the full group waits",
+   "table": "shared_item",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 150
+    }
+   ],
+   "expect": [
+    {
+     "group": "Fast",
+     "outcome": "Trade",
+     "code": "BuyN"
+    },
+    {
+     "group": "Full",
+     "outcome": null,
+     "code": null
+    }
+   ],
+   "summary": "BuyN"
+  },
+  {
+   "name": "an item shared by two groups: the full group can still conflict",
+   "table": "shared_item",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 150
+    },
+    {
+     "at_ms": 2,
+     "id": 2,
+     "value": 0.1
+    }
+   ],
+   "expect": [
+    {
+     "group": "Fast",
+     "outcome": "Trade",
+     "code": "BuyN"
+    },
+    {
+     "group": "Full",
+     "outcome": "Conflict",
+     "code": null
+    }
+   ],
+   "summary": "BuyN"
+  },
+  {
+   "name": "timeout_ms 0: the group waits without a time limit",
+   "table": "no_timeout",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 100000,
+     "tick": true
+    },
+    {
+     "at_ms": 200000,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "a disabled file decides nothing",
+   "table": "disabled",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 150
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": null,
+     "code": null
+    }
+   ],
+   "summary": null
+  },
+  {
+   "name": "items at the top level form one group with collect_window_ms as its timer",
+   "table": "legacy_items",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 301,
+     "tick": true
+    }
+   ],
+   "expect": [
+    {
+     "group": "Items",
+     "outcome": "Timeout",
+     "code": null
+    }
+   ],
+   "summary": "Timeout"
+  },
+  {
+   "name": "items at the top level: all arrive in time",
+   "table": "legacy_items",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 125
+    },
+    {
+     "at_ms": 300,
+     "id": 3,
+     "value": 0
+    }
+   ],
+   "expect": [
+    {
+     "group": "Items",
+     "outcome": "Trade",
+     "code": "BuyA"
+    }
+   ],
+   "summary": "BuyA"
+  },
+  {
+   "name": "nothing arrives: no outcome",
+   "table": "main_and_secondary",
+   "steps": [
+    {
+     "at_ms": 1000,
+     "tick": true
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": null,
+     "code": null
+    }
+   ],
+   "summary": null
+  },
+  {
+   "name": "after an outcome further figures change nothing",
+   "table": "prn",
+   "steps": [
+    {
+     "at_ms": 0,
+     "id": 1,
+     "value": 150
+    },
+    {
+     "at_ms": 2,
+     "id": 3,
+     "value": -30
+    }
+   ],
+   "expect": [
+    {
+     "group": "Release",
+     "outcome": "Trade",
+     "code": "BuyN"
+    }
+   ],
+   "summary": "BuyN"
+  }
+ ]
+}
